@@ -1,0 +1,36 @@
+{
+  "name": "feedback-form",
+  "version": "1.0.0",
+  "description": "Creating a project using Node.js, Parcel",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "parcel src/index.html --no-cors",
+    "build": "parcel build src/index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aleks-martyn/feedback-form.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/aleks-martyn/feedback-form/issues"
+  },
+  "homepage": "https://github.com/aleks-martyn/feedback-form#readme",
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4",
+    "parcel": "2.16.4"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  },
+  "dependencies": {
+    "lodash.throttle": "^4.1.1"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true,
+    "lmdb@2.8.5": true,
+    "@swc/core@1.16.32": true,
+    "msgpackr-extract@3.0.7": true
+  }
+}
