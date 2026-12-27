@@ -1,4 +1,8 @@
+import throttle from 'lodash.throttle';
+
 const STORAGE_KEY = 'feedback-msg';
+
+const formData = {};
 
 const refs = {
   form: document.querySelector('.js-feedback-form'),
@@ -6,7 +10,15 @@ const refs = {
 };
 
 refs.form.addEventListener('submit', onFormSubmit);
-refs.textarea.addEventListener('input', onTextareaInput);
+refs.textarea.addEventListener('input', throttle(onTextareaInput, 500));
+
+refs.form.addEventListener('input', e => {
+  console.log(e.target.name);
+  console.log(e.target.value);
+
+  formData[e.target.name] = e.target.value;
+  console.log(formData);
+});
 
 populateTextarea();
 
