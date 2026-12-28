@@ -19,7 +19,8 @@
   "homepage": "https://github.com/aleks-martyn/feedback-form#readme",
   "devDependencies": {
     "@parcel/transformer-sass": "^2.16.4",
-    "parcel": "2.16.4"
+    "parcel": "2.16.4",
+    "prettier": "^3.10.3"
   },
   "overrides": {
     "@lezer/lr": "1.4.13"
