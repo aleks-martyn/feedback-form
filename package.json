@@ -18,6 +18,7 @@
   },
   "homepage": "https://github.com/aleks-martyn/feedback-form#readme",
   "devDependencies": {
+    "@parcel/transformer-inline-string": "^2.16.4",
     "@parcel/transformer-sass": "^2.16.4",
     "parcel": "2.16.4",
     "prettier": "^3.10.3"
@@ -26,8 +27,8 @@
     "@lezer/lr": "1.4.13"
   },
   "dependencies": {
-    "lodash.throttle": "^4.1.1",
-    "parcel-transformer-handlebars": "^1.0.0"
+    "handlebars": "^4.7.10",
+    "lodash.throttle": "^4.1.1"
   },
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,

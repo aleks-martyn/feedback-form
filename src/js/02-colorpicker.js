@@ -1,6 +1,5 @@
-import colorCardTpl from '../templates/color-card.hbs';
 import colors from './colors.json';
 import '../css/colorpicker.scss';
+import { colorCardTpl } from '../templates/index.js';
 
-console.log(colors);
 console.log(colorCardTpl(colors[0]));
