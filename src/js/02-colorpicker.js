@@ -1,5 +1,6 @@
+// import { colorCardTpl } from '../templates/index.js';
+import { colorCardsTpl } from '../templates/index.js';
 import colors from './colors.json';
-import { colorCardTpl } from '../templates/index.js';
 import '../css/colorpicker.scss';
 
 const paletteContainer = document.querySelector('.js-palette');
@@ -10,7 +11,8 @@ paletteContainer.insertAdjacentHTML('beforeend', cardsMarkup);
 paletteContainer.addEventListener('click', onPaletteContainerClick);
 
 function createColorCardsMarkup(colors) {
-  return colors.map(colorCardTpl).join('');
+  // return colors.map(colorCardTpl).join('');
+  return colorCardsTpl(colors);
 }
 
 function onPaletteContainerClick(evt) {
